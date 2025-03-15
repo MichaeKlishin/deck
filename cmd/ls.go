@@ -31,11 +31,7 @@ var lsCmd = &cobra.Command{
 	Short: "list Google Slides presentations",
 	Long:  `list Google Slides presentations.`,
 	RunE: func(cmd *cobra.Command, args []string) error {
-		d, err := deck.New(cmd.Context(), "")
-		if err != nil {
-			return err
-		}
-		slides, err := d.List()
+		slides, err := deck.List(cmd.Context())
 		if err != nil {
 			return err
 		}
