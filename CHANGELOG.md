@@ -1,5 +1,7 @@
 # Changelog
 
+## [v1.21.6](https://github.com/MichaeKlishin/deck/commits/v1.21.6) - 2026-02-12
+
 ## [v1.21.6](https://github.com/k1LoW/deck/compare/v1.21.5...v1.21.6) - 2025-10-29
 ### New Features 🎉
 - fix: simplify image comparison logic by removing MIME type check by @k1LoW in https://github.com/k1LoW/deck/pull/461
